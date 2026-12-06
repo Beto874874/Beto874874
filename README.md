@@ -1,72 +1,58 @@
 <div align="center">
-<img width="100%" src="./banner1.svg"/>
+<img width="100%" src="./banner.svg"/>
 </div>
-
 
 <div align="center">
 
-## About Me
+<h3> <samp> Systems Engineer | Backend Developer | Full Stack Developer </samp></h3>
 
-Hi, I'm Juan Alberto. I like developing software, and I love facing new challenges and solving them by bringing creativity into my code. I also enjoy exploring and learning about new tools that are disrupting the industry. I specialize in web development and building robust, scalable backend architectures and databases.
+<h4 align="center">
+  <samp>
+    Focused on full-stack development, with a strong emphasis on backend engineering, application architecture, and database design. Building web applications from the ground up, working across server-side logic, API design, data modeling, and frontend integration. Constantly exploring new technologies, expanding technical knowledge, and learning through continuous hands-on development.
+    </samp
+</h4>
 
+<br/>
+
+---
+
+<br/>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,express,react" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongo,supabase,docker,prisma" />
 </div>
 
 ---
 
-## Tech Stack
+<br/>
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Beto874874&theme=holi-theme&border_radius=4&hide_border=true"
+    height="150"
+    width="44%"
+    alt="GitHub Streak"
+  />
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Beto874874&layout=compact&theme=holi&border_radius=4&hide_border=true&size_weight=0.5&count_weight=0.5"
+  height="150"
+  width="44%"
+  alt="Top Languages"
+/>
 </p>
-
-### Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-</p>
-
-### Databases
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-
-### Tools & Others
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-
 
 ---
- 
-## Contact
- 
+
 <p align="center">
   <a href="mailto:juanaaa874@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/juan-alberto-trujillo-herrera-7266152b7/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/juan-alberto-trujillo-herrera-7266152b7/" >
+    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
-  &nbsp;
-  <a href="https://github.com/Beto874874" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/Beto874874" >
+    <img src="https://skillicons.dev/icons?i=github" />
   </a>
 </p>
-
----
