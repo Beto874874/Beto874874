@@ -4,13 +4,13 @@
 
 <div align="center">
 
-<h3> <samp> Systems Engineer | Backend Developer | Full Stack Developer </samp></h3>
+<h2> <samp> Systems Engineer | Backend Developer | Full Stack Developer </samp></h2>
 
-<h4 align="center">
+<h3 align="center">
   <samp>
     Focused on full-stack development, with a strong emphasis on backend engineering, application architecture, and database design. Building web applications from the ground up, working across server-side logic, API design, data modeling, and frontend integration. Constantly exploring new technologies, expanding technical knowledge, and learning through continuous hands-on development.
     </samp
-</h4>
+</h3>
 
 <br/>
 
@@ -19,9 +19,18 @@
 <br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,express,react" />
+  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://skillicons.dev/icons?i=js" />
+  <img src="https://skillicons.dev/icons?i=ts" />
+  <img src="https://skillicons.dev/icons?i=nodejs" />
+  <img src="https://skillicons.dev/icons?i=express" />
+  <img src="https://skillicons.dev/icons?i=react" />
   <br>
-  <img src="https://skillicons.dev/icons?i=postgres,mongo,supabase,docker,prisma" />
+  <img src="https://skillicons.dev/icons?i=postgres" />
+  <img src="https://skillicons.dev/icons?i=mongo" />
+  <img src="https://skillicons.dev/icons?i=supabase" />
+  <img src="https://skillicons.dev/icons?i=docker" />
+  <img src="https://skillicons.dev/icons?i=prisma" />
 </div>
 
 ---
@@ -45,14 +54,16 @@
 
 ---
 
-<p align="center">
+<div align="center">
   <a href="mailto:juanaaa874@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
+    <img src="https://cdn.simpleicons.org/gmail/D1DCE8?viewbox=auto" width="28" style="vertical-align: middle;" />
   </a>
-  <a href="https://www.linkedin.com/in/juan-alberto-trujillo-herrera-7266152b7/" >
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/juan-alberto-trujillo-herrera-7266152b7/">
+    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23D1DCE8" width="28" style="vertical-align: middle; transform: translateY(2px);" />
   </a>
-  <a href="https://github.com/Beto874874" >
-    <img src="https://skillicons.dev/icons?i=github" />
+  &nbsp;&nbsp;
+  <a href="https://github.com/Beto874874">
+    <img src="https://cdn.simpleicons.org/github/D1DCE8?viewbox=auto" width="28" style="vertical-align: middle;" />
   </a>
-</p>
+</div>
