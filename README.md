@@ -6,13 +6,11 @@
 
 <h2> <samp> Systems Engineer | Backend Developer | Full Stack Developer </samp></h2>
 
-<h3 align="center">
+<p align="center" style="font-size: 1.17em; font-weight: normal;">
   <samp>
     Focused on full-stack development, with a strong emphasis on backend engineering, application architecture, and database design. Building web applications from the ground up, working across server-side logic, API design, data modeling, and frontend integration. Constantly exploring new technologies, expanding technical knowledge, and learning through continuous hands-on development.
-    </samp
-</h3>
-
-<br/>
+  </samp>
+</p>
 
 ---
 
